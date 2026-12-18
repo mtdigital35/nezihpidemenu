@@ -133,61 +133,14 @@
 
             <!-- Özel SVG Logo ve Marka Kimliği -->
             <div class="flex flex-col items-center text-center">
-                <!-- NP Monogram + Buğday Başağı Özel SVG -->
-                <div class="mb-3 relative flex items-center justify-center">
-                    <svg class="w-36 h-24 sm:w-44 sm:h-28 drop-shadow-lg" viewBox="0 0 220 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Nezih Pide Logo">
-                        <!-- Sol Dekoratif Başak Dalı -->
-                        <g stroke="#DFC69B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
-                            <path d="M44 108C28 92 24 68 34 44" />
-                            <path d="M31 94C21 91 17 83 22 76C28 80 31 87 31 94Z" fill="#DFC69B" fill-opacity="0.25"/>
-                            <path d="M33 93C41 88 45 80 41 73C35 77 32 85 33 93Z" fill="#DFC69B" fill-opacity="0.25"/>
-                            <path d="M29 74C20 70 17 62 22 56C28 60 30 67 29 74Z" fill="#DFC69B" fill-opacity="0.25"/>
-                            <path d="M31 73C39 68 43 60 39 54C33 58 30 65 31 73Z" fill="#DFC69B" fill-opacity="0.25"/>
-                            <path d="M32 54C26 48 26 41 31 36C35 41 35 48 32 54Z" fill="#DFC69B" fill-opacity="0.25"/>
-                        </g>
-
-                        <!-- Sağ Dekoratif Başak Dalı -->
-                        <g stroke="#DFC69B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
-                            <path d="M176 108C192 92 196 68 186 44" />
-                            <path d="M189 94C199 91 203 83 198 76C192 80 189 87 189 94Z" fill="#DFC69B" fill-opacity="0.25"/>
-                            <path d="M187 93C179 88 175 80 179 73C185 77 188 85 187 93Z" fill="#DFC69B" fill-opacity="0.25"/>
-                            <path d="M191 74C200 70 203 62 198 56C192 60 190 67 191 74Z" fill="#DFC69B" fill-opacity="0.25"/>
-                            <path d="M189 73C181 68 177 60 181 54C187 58 190 65 189 73Z" fill="#DFC69B" fill-opacity="0.25"/>
-                            <path d="M188 54C194 48 194 41 189 36C185 41 185 48 188 54Z" fill="#DFC69B" fill-opacity="0.25"/>
-                        </g>
-
-                        <!-- Merkez N Harfi (Krem/Beyaz Serif) -->
-                        <path d="M62 106V36H78L108 82V36H121V106H106L75 58V106H62Z" fill="#FDFBF7"/>
-                        
-                        <!-- Merkez P Harfi (Krem/Beyaz Serif) -->
-                        <path d="M114 36H140C154 36 163 44 163 57C163 70 154 78 140 78H126V106H114V36ZM126 67H138C146 67 150 63 150 57C150 51 146 47 138 47H126V67Z" fill="#FDFBF7"/>
-
-                        <!-- NP Monogramı İçindeki Altın Buğday Başağı -->
-                        <g>
-                            <path d="M112 114C104 94 106 66 125 26" stroke="#D4A857" stroke-width="2.6" stroke-linecap="round"/>
-                            <!-- Başak Taneleri -->
-                            <path d="M107 98C97 95 93 86 98 79C104 83 107 90 107 98Z" fill="#D4A857"/>
-                            <path d="M109 96C118 92 122 83 117 77C111 81 108 88 109 96Z" fill="#E5BE73"/>
-                            <path d="M107 79C97 75 94 66 99 59C105 63 108 71 107 79Z" fill="#D4A857"/>
-                            <path d="M110 77C119 73 123 64 118 58C112 62 109 69 110 77Z" fill="#E5BE73"/>
-                            <path d="M111 60C102 55 100 46 106 40C111 44 113 52 111 60Z" fill="#D4A857"/>
-                            <path d="M114 58C123 54 127 46 123 39C117 43 114 50 114 58Z" fill="#E5BE73"/>
-                            <path d="M118 42C113 35 114 27 120 22C124 28 123 36 118 42Z" fill="#E5BE73"/>
-                        </g>
-                    </svg>
-                </div>
-
-                <!-- İşletme Adı ve Kuruluş Yılı -->
-                <h1 class="font-serif text-4xl sm:text-5xl font-extrabold tracking-tight text-white">
-                    Nezih Pide
+                <!-- Müşterinin gönderdiği marka logosu -->
+                <h1 class="mb-3 w-full flex justify-center">
+                    <img src="assets/brand/nezih-pide-logo.jpg"
+                         alt="Nezih Pide — Since 1987"
+                         width="1254" height="488"
+                         class="w-full max-w-[460px] h-auto object-contain"
+                         fetchpriority="high">
                 </h1>
-                <div class="flex items-center gap-3 mt-1.5">
-                    <span class="h-px w-8 bg-wheat-400/50"></span>
-                    <span class="text-wheat-400 font-semibold tracking-[0.2em] text-xs sm:text-sm uppercase">
-                        1987'den Beri
-                    </span>
-                    <span class="h-px w-8 bg-wheat-400/50"></span>
-                </div>
 
                 <!-- Slogan -->
                 <p class="mt-4 font-serif italic text-base sm:text-lg text-wheat-100/95 max-w-md">
